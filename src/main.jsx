@@ -8,16 +8,6 @@ const products = [
   {id:1,name:'Wireless Noise Cancelling Headphones',category:'Audio',price:3290,old:4590,rating:4.8,tag:'BEST SELLER',emoji:'🎧',color:'#e9e3ff'},
   {id:2,name:'Smart Watch Series 8',category:'Wearables',price:2490,old:3490,rating:4.7,tag:'HOT DEAL',emoji:'⌚',color:'#e1f1ee'},
   {id:3,name:'Ultra Slim Laptop 15.6-inch',
-  {id:1,name:'Wireless Noise Cancelling Headphones',category:'Audio',price:3290,old:4590,rating:4.8,tag:'BEST SELLER',emoji:'🎧',color:'#e9e3ff'},
-  {id:2,name:'Smart Watch Series 8',category:'Wearables',price:2490,old:3490,rating:4.7,tag:'HOT DEAL',emoji:'⌚',color:'#e1f1ee'},
-  {id:3,name:'Ultra Slim Laptop 15.6-inch',category:'Computers',price:58900,old:64900,rating:4.9,tag:'TOP PICK',emoji:'💻',color:'#e4edf9'},
-  {id:4,name:'Pro Wireless Gaming Controller',category:'Gaming',price:3890,old:4990,rating:4.6,tag:'',emoji:'🎮',color:'#fce8df'},
-  {id:5,name:'Smartphone X 128GB',category:'Mobiles',price:28990,old:32990,rating:4.8,tag:'NEW',emoji:'📱',color:'#e8efff'},
-  {id:6,name:'Portable Bluetooth Speaker',category:'Audio',price:1790,old:2290,rating:4.5,tag:'',emoji:'🔊',color:'#fff0d9'},
-  {id:7,name:'Mirrorless Digital Camera',category:'Cameras',price:72900,old:79900,rating:4.9,tag:'PREMIUM',emoji:'📷',color:'#e8e8e8'},
-  {id:8,name:'Fast Charging Power Bank',category:'Accessories',price:1490,old:1990,rating:4.6,tag:'',emoji:'🔋',color:'#e5f2e7'}
-];
-const categories = [
   {name:'Mobiles',icon:Smartphone,count:'Phones & tablets'},
   {name:'Computers',icon:Laptop,count:'Laptops & PCs'},
   {name:'Audio',icon:Headphones,count:'Headphones & speakers'},
