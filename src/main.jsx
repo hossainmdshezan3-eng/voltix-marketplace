@@ -4,8 +4,8 @@ import { Search, ShoppingCart, Menu, X, Heart, ChevronRight, Headphones, Laptop,
 import '../style.css';
 
 const products = [
-  {id:1,name:'Wireless Noise Cancelling Headphones',
-  {id:1,name:'Wireless Noise Cancelling Headphones',
+  {id:1,name:'Wireless Noise Cancelling Headphones',category:'Audio',price:3290,old:4590,rating:4.8,tag:'BEST SELLER',emoji:'🎧',color:'#e9e3ff'},
+  {id:2,name:'Smart Watch Series 8',category:'Wearables',price:2490,old:3490,rating:4.7,tag:'HOT DEAL',emoji:'⌚',color:'#e1f1ee'},
   {id:1,name:'Wireless Noise Cancelling Headphones',category:'Audio',price:3290,old:4590,rating:4.8,tag:'BEST SELLER',emoji:'🎧',color:'#e9e3ff'},
   {id:2,name:'Smart Watch Series 8',category:'Wearables',price:2490,old:3490,rating:4.7,tag:'HOT DEAL',emoji:'⌚',color:'#e1f1ee'},
   {id:3,name:'Ultra Slim Laptop 15.6-inch',category:'Computers',price:58900,old:64900,rating:4.9,tag:'TOP PICK',emoji:'💻',color:'#e4edf9'},
