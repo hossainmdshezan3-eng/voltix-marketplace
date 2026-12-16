@@ -1,7 +1,12 @@
 import React, { useMemo, useState } from 'react';
-import React, { useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import {
+  Search, ShoppingCart, Menu, X, Heart, ChevronRight,
+  Headphones, Laptop, Smartphone, Watch, Camera, Gamepad2,
+  Truck, ShieldCheck, RefreshCw, Store, Plus, Minus,
+  Zap, Star, ArrowRight, User, Package, Trash2
+} from 'lucide-react';
+import '../style.css';
   Search, ShoppingCart, Menu, X, Heart, ChevronRight,
   Headphones, Laptop, Smartphone, Watch, Camera, Gamepad2,
   Truck, ShieldCheck, RefreshCw, Store, Plus, Minus,
