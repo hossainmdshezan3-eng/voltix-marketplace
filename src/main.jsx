@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Search, ShoppingCart, Menu, X, Heart, ChevronRight, Headphones, Laptop, Smartphone, Watch, Camera, Gamepad2, Truck, ShieldCheck, RefreshCw, Store, Plus, Minus, Zap, Star, ArrowRight } from 'lucide-react';
-import './style.css';
+import '../style.css';
 
 const products = [
   {id:1,name:'Wireless Noise Cancelling Headphones',category:'Audio',price:3290,old:4590,rating:4.8,tag:'BEST SELLER',emoji:'🎧',color:'#e9e3ff'},
